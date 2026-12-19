@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_vector_db_light" x1="24" y1="8" x2="39" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M24 8.2A14.8 4.8 0 0 1 38.8 13.0V35.0A14.8 4.8 0 0 1 24 39.8V8.2Z" fill="url(#pc_vector_db_light)"/><ellipse cx="24" cy="13.0" rx="14.8" ry="4.8" stroke="#0B1F16" stroke-width="3.6"/><path d="M9.2 13.0V35.0A14.8 4.8 0 0 0 38.8 35.0V13.0" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><path d="M9.2 24.0A14.8 4.8 0 0 0 38.8 24.0" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

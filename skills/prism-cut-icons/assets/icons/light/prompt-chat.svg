@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_prompt_chat_light" x1="24" y1="10" x2="40" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M24 10H40V32H24V10Z" fill="url(#pc_prompt_chat_light)"/><path d="M7.8 9.8H40.2V32.2H21.2L12.6 38.8V32.2H7.8Z" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><path d="M14.2 17.2L18.8 21L14.2 24.8" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><line x1="22" y1="24.8" x2="29.5" y2="24.8" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

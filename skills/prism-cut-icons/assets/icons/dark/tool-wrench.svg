@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_tool_wrench_dark" x1="36" y1="10" x2="22" y2="26" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <polygon points="31.5,9.6 38.4,13.6 38.4,21.6 31.5,25.6 24.6,21.6 24.6,13.6" fill="url(#pc_tool_wrench_dark)"/><path d="M26.2 10.6A10.2 10.2 0 0 0 19.2 25.0L8.8 35.4L12.6 39.2L23.0 28.8A10.2 10.2 0 0 0 37.4 21.8L32.8 21.8L26.2 15.2Z" stroke="#F4F1E8" stroke-width="3.6" stroke-linejoin="miter"/>
-</svg>

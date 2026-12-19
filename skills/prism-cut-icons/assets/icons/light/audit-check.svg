@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_audit_check_light" x1="10" y1="29" x2="38" y2="29" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="9.8" y="24" width="28.4" height="15.2" fill="url(#pc_audit_check_light)"/><rect x="9.8" y="8.8" width="28.4" height="30.4" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><line x1="15.5" y1="16.5" x2="32.5" y2="16.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><path d="M17.5 29.5L22 34L31 25" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

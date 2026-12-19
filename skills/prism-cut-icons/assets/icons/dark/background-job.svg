@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_background_job_dark" x1="8" y1="24" x2="30" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="8.2" y="15.2" width="21.2" height="17.6" fill="url(#pc_background_job_dark)"/><rect x="7.8" y="14.8" width="32.4" height="18.4" stroke="#F4F1E8" stroke-width="3.6" stroke-linejoin="miter"/><line x1="18.6" y1="14.8" x2="18.6" y2="33.2" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><line x1="29.4" y1="14.8" x2="29.4" y2="33.2" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><polygon points="33.2,20.4 37.4,24 33.2,27.6" fill="#F4F1E8"/>
-</svg>

@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_model_router_light" x1="7" y1="24" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <circle cx="15" cy="24" r="9.5" fill="url(#pc_model_router_light)"/><path d="M15 24H26L37.5 12.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M26 24L37.5 35.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M31.5 12.5H38.5V19.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M31.5 35.5H38.5V28.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

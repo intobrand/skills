@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_recurring_billing_light" x1="38" y1="10" x2="18" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M24 24V9.5A14.5 14.5 0 0 1 38.5 24H24Z" fill="url(#pc_recurring_billing_light)"/><path d="M10.4 18.8A14.6 14.6 0 0 1 35.8 14.8" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><path d="M29.8 14.8H36.6V8" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M37.6 29.2A14.6 14.6 0 0 1 12.2 33.2" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><path d="M18.2 33.2H11.4V40" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_expense_split_light" x1="40" y1="8" x2="18" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="19" y="8" width="22" height="22" fill="url(#pc_expense_split_light)"/><rect x="8.8" y="17.8" width="21.4" height="21.4" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><path d="M28 8.8H39.2V20" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

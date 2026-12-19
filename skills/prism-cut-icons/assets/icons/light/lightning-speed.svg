@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_lightning_speed_light" x1="36" y1="10" x2="18" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M28.2 8L12.2 24H22.6L19.6 40L36.2 22.4H25.6L28.2 8Z" fill="url(#pc_lightning_speed_light)"/><path d="M28.2 8L12.2 24H22.6L19.6 40" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

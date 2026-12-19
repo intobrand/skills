@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_card_payment_light" x1="40" y1="21" x2="8" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="7.8" y="17.6" width="32.4" height="6.8" fill="url(#pc_card_payment_light)"/><rect x="7.8" y="11.8" width="32.4" height="24.4" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><rect x="13.2" y="27.6" width="8.4" height="3.6" fill="#0B1F16"/>
-</svg>

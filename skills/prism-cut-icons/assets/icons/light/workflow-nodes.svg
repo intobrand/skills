@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_workflow_nodes_light" x1="28" y1="22" x2="42" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="27" y="25" width="15" height="15" fill="url(#pc_workflow_nodes_light)"/><rect x="7.8" y="8.8" width="12.4" height="12.4" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><path d="M20.2 15H33.5V26.2" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><rect x="27.8" y="26.8" width="12.4" height="12.4" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/>
-</svg>

@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_search_discovery_light" x1="7" y1="22" x2="28" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <circle cx="17.5" cy="21.5" r="11" fill="url(#pc_search_discovery_light)"/><circle cx="26.5" cy="21.5" r="10.8" stroke="#0B1F16" stroke-width="3.6"/><line x1="34.2" y1="29.2" x2="40.6" y2="35.6" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

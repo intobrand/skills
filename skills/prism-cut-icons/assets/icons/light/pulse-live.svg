@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_pulse_live_light" x1="8" y1="24" x2="40" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="7.5" y="16.5" width="33" height="15" fill="url(#pc_pulse_live_light)"/><path d="M7.5 24H14.5L19.5 14.5L27.5 33.5L32.5 24H40.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

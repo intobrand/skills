@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_calendar_schedule_dark" x1="9" y1="18" x2="39" y2="18" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="8.8" y="13.2" width="30.4" height="9.2" fill="url(#pc_calendar_schedule_dark)"/><rect x="8.8" y="13.2" width="30.4" height="26" stroke="#F4F1E8" stroke-width="3.6" stroke-linejoin="miter"/><line x1="16.4" y1="7" x2="16.4" y2="13.2" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><line x1="31.6" y1="7" x2="31.6" y2="13.2" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><rect x="27" y="27" width="5.8" height="5.8" fill="#F4F1E8"/>
-</svg>

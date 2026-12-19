@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_role_permissions_light" x1="25" y1="22" x2="41" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M26 23H40V32.5L33 39.5L26 32.5V23Z" fill="url(#pc_role_permissions_light)"/><circle cx="19" cy="15.5" r="5" stroke="#0B1F16" stroke-width="3.6"/><path d="M22.5 38.2H8.8V34A10.2 10.2 0 0 1 25.5 26" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M27.2 24.2H38.8V32L33 37.8L27.2 32V24.2Z" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/>
-</svg>

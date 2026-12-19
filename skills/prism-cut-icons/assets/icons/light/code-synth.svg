@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_code_synth_light" x1="34" y1="7" x2="24" y2="26" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <polygon points="33.5,6.8 36.2,13.6 43.0,16.3 36.2,19.0 33.5,25.8 30.8,19.0 24.0,16.3 30.8,13.6" fill="url(#pc_code_synth_light)"/><path d="M23.5 11.8H8.8V38.2H36.2V26.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><line x1="14.2" y1="22.8" x2="24.2" y2="22.8" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><line x1="14.2" y1="30.2" x2="28.8" y2="30.2" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

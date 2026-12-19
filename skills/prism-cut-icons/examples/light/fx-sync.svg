@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_fx_sync_light" x1="41" y1="9" x2="17" y2="31" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <circle cx="30" cy="20" r="12.5" fill="url(#pc_fx_sync_light)"/><circle cx="18.5" cy="27.5" r="11.5" stroke="#0B1F16" stroke-width="3.6"/>
-</svg>

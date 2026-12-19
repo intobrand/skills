@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_fingerprint_id_dark" x1="24" y1="12" x2="24" y2="39" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M18 39V22A6 6 0 0 1 30 22V39H18Z" fill="url(#pc_fingerprint_id_dark)"/><path d="M10.2 38V22A13.8 13.8 0 0 1 37.8 22V38" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><path d="M16.8 38V22.5A7.2 7.2 0 0 1 31.2 22.5V34" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><line x1="24" y1="22.5" x2="24" y2="39" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

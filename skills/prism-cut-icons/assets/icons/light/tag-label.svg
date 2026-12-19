@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_tag_label_light" x1="39" y1="24" x2="10" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <polygon points="24.2,9.4 38.8,24 24,38.8 9.4,24.2" fill="url(#pc_tag_label_light)"/><path d="M9.2 9.2H24.2L39.0 24L24 39.0L9.2 24.2Z" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><rect x="14.4" y="14.4" width="4.4" height="4.4" fill="#0B1F16"/>
-</svg>

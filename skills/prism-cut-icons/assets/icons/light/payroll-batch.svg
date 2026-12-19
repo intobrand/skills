@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_payroll_batch_light" x1="10" y1="12" x2="38" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="13" y="9" width="27" height="14" fill="url(#pc_payroll_batch_light)"/><rect x="7.8" y="17.2" width="29.4" height="21" stroke="#0B1F16" stroke-width="3.6" stroke-linejoin="miter"/><path d="M14 10.8H40.2V31.2" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><line x1="13.5" y1="27.7" x2="25.5" y2="27.7" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

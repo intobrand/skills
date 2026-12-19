@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_ledger_bookmark_light" x1="27" y1="7" x2="27" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M21.5 7H33.5V28L27.5 23.2L21.5 28V7Z" fill="url(#pc_ledger_bookmark_light)"/><path d="M18.5 8.8H9.8V39.2H38.2V7" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_lock_vault_dark" x1="24" y1="22" x2="38" y2="39" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="24" y="21.8" width="14.2" height="17.4" fill="url(#pc_lock_vault_dark)"/><path d="M16.6 21.8V16.2A7.4 7.4 0 0 1 31.4 16.2V21.8" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><rect x="9.8" y="21.8" width="28.4" height="17.4" stroke="#F4F1E8" stroke-width="3.6" stroke-linejoin="miter"/><rect x="22.2" y="27.2" width="3.6" height="6.6" fill="#F4F1E8"/>
-</svg>

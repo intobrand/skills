@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_git_branch_dark" x1="34" y1="7" x2="26" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <circle cx="33.6" cy="14.6" r="7.4" fill="url(#pc_git_branch_dark)"/><circle cx="14.4" cy="11.6" r="4.0" stroke="#F4F1E8" stroke-width="3.6"/><circle cx="14.4" cy="36.4" r="4.0" stroke="#F4F1E8" stroke-width="3.6"/><circle cx="33.6" cy="14.6" r="4.0" stroke="#F4F1E8" stroke-width="3.6"/><line x1="14.4" y1="15.6" x2="14.4" y2="32.4" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><path d="M14.4 27.6H33.6V18.6" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

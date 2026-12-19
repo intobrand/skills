@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_pie_allocation_light" x1="41" y1="7" x2="25" y2="23" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M26.5 21.5V6.5A15 15 0 0 1 41.5 21.5H26.5Z" fill="url(#pc_pie_allocation_light)"/><path d="M22.5 9.8A14.8 14.8 0 1 0 37.3 24.6H22.5V9.8Z" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

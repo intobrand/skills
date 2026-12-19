@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_treasury_yield_light" x1="24" y1="17" x2="24" y2="39" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M13.5 34.5L21.5 23.5L26 28L33.5 20.5L39 20.5A15.5 15.5 0 0 1 13.5 34.5Z" fill="url(#pc_treasury_yield_light)"/><circle cx="24" cy="24" r="16.2" stroke="#0B1F16" stroke-width="3.6"/><path d="M15.5 29.5L21.5 23.5L26 28L33 21" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M27.5 21H33V26.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>

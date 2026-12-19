@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_bell_alert_light" x1="24" y1="9" x2="36" y2="35" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0A6842" stop-opacity="0.95"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M24 9.5A11.5 11.5 0 0 1 35.5 21V33.5H24V9.5Z" fill="url(#pc_bell_alert_light)"/><path d="M12.5 33.5V21A11.5 11.5 0 0 1 35.5 21V33.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><line x1="8" y1="33.5" x2="40" y2="33.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/><line x1="19.5" y1="39.5" x2="28.5" y2="39.5" stroke="#0B1F16" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

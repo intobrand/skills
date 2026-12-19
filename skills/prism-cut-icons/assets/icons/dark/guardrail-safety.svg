@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_guardrail_safety_dark" x1="10" y1="18" x2="38" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <rect x="10" y="15.5" width="28" height="17" fill="url(#pc_guardrail_safety_dark)"/><line x1="9.8" y1="7.5" x2="9.8" y2="40.5" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><line x1="38.2" y1="7.5" x2="38.2" y2="40.5" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><line x1="9.8" y1="17.5" x2="38.2" y2="17.5" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/><line x1="9.8" y1="30.5" x2="38.2" y2="30.5" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt"/>
-</svg>

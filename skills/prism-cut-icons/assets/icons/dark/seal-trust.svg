@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-  <defs><linearGradient id="pc_seal_trust_dark" x1="24" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D88A" stop-opacity="0.92"/><stop offset="55%" stop-color="#18A668" stop-opacity="0.62"/><stop offset="100%" stop-color="#0A6842" stop-opacity="0.22"/></linearGradient></defs>
-  <path d="M24 8H31.5L40 16.5V31.5L31.5 40H24V8Z" fill="url(#pc_seal_trust_dark)"/><path d="M16.5 8.5H31.5L39.5 16.5V31.5L31.5 39.5H16.5L8.5 31.5V16.5L16.5 8.5Z" stroke="#F4F1E8" stroke-width="3.6" stroke-linejoin="miter"/><path d="M17.5 24.2L22 28.7L30.8 19.9" stroke="#F4F1E8" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter"/>
-</svg>
