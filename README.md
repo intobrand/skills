@@ -2,9 +2,10 @@
 
 **Design assets that stay on brand.**
 
-Original icon, app icon, and 2.5D illustration collections proved inside cohesive brand worlds, shipped with paired pure-vector files and the matching AI style skills behind them—so what you make next still belongs.
+Explore original animated stickers, icons, app icons, and 2.5D illustrations in real layouts. Download the files and use the matching Style Skills to extend each collection.
 
 - **Website**: [intobrand.design](https://intobrand.design)
+- [Sticker](https://intobrand.design/stickers)
 - **Icon**: [intobrand.design/icons](https://intobrand.design/icons)
 - **App Icon**: [intobrand.design/app-icons](https://intobrand.design/app-icons)
 - **Illustration**: [intobrand.design/illustrations](https://intobrand.design/illustrations)
@@ -15,6 +16,12 @@ Original icon, app icon, and 2.5D illustration collections proved inside cohesiv
 ---
 
 ## Collections
+
+### 05 · Doodle Pals Stickers · v1.1.0
+
+34 hand-drawn crayon stickers for chat, including 23 everyday designs and 11 Christmas designs. Each sticker comes with a 512 × 512 SVG and a 320 × 320 looping animation in WebP, APNG, and GIF.
+
+[Preview the stickers](https://intobrand.design/stickers/doodle-pals) · [Open the complete collection](skills/doodle-pals-stickers/) · [Read the sticker license](skills/doodle-pals-stickers/LICENSE.txt)
 
 ### 04 · Kinetic Cut App Icons · v1.3.0
 
@@ -66,6 +73,9 @@ Give your coding or design agent the matching style skill so it can draw **icon 
 ### Option 1 · Skills CLI (Claude Code, Cursor, Codex, Antigravity)
 
 ```bash
+# Doodle Pals Stickers
+npx skills add intobrand/intobrand --skill doodle-pals-stickers
+
 # Kinetic Cut App Icons (v1.3.0; 50 modular 256x256 app icons + 7 iOS bases)
 npx skills add intobrand/intobrand --skill kinetic-cut-app-icons
 
@@ -116,6 +126,7 @@ intobrand/
 ├── LICENSE.txt                                    # intobrand Free Commercial License v1.0
 ├── README.md
 └── skills/
+    ├── doodle-pals-stickers/                     # 34 stickers in four formats, examples, brush, and auditor
     ├── kinetic-cut-app-icons/                     # 50 modular app icons (100 foregrounds, 7 iOS bases, 125 composed) + SKILL.md + composer & auditor
     ├── oil-pastel-icons/                          # 100 paired designs (200 SVGs), examples, compiler, and auditor
     ├── prism-cut-icons/                           # 100 paired SVGs (200 files) + SKILL.md + icon_audit.py
@@ -168,6 +179,8 @@ Design & engineering contributors: **[intobrand](https://github.com/intobrand)**
 ---
 
 ## License
+
+For Doodle Pals Stickers, see the [license included with the collection](skills/doodle-pals-stickers/LICENSE.txt).
 
 Released under the **[intobrand Free Commercial License v1.0](LICENSE.txt)**:
 
